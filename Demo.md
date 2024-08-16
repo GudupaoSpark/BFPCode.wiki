@@ -1,10 +1,10 @@
 # BFPCode Demo
 
-提供一些建议的使用方法，适用于版本 `1.6.1`
+提供一些建议的使用方法，适用于版本 `1.6.2`
 
-请先安装 `BFPCode 1.6.1`版本 ：
+请先安装 `BFPCode 1.6.2`版本 ：
 ``` shell
->python3 -m pip install BFPCode=1.6.1
+python3 -m pip install BFPCode=1.6.2
 ```
 ## BrainfuckShell
 
