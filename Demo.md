@@ -51,3 +51,7 @@ print(f"结果：{l}") # 输出结果
 brainfuck 成功的复杂化了代码，防止他人理解并修改你的代码
 
 熟练运用 BFPCode 可以增强你在工作中的不可替代性（请做好挨打的准备）
+
+---
+
+进一步学习 Brainfuck 可以查看以下文章：https://baike.baidu.com/item/Brainfuck/1152785
